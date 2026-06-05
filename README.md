@@ -7,7 +7,7 @@
 * 🎓 B.E. in Artificial Intelligence & Machine Learning (2022–2026), BIET Davangere
 * 🤖 Passionate about Artificial Intelligence and Machine Learning
 * 📊 Interested in Data Analytics and Data-Driven Decision Making
-* 🐍 Skilled in Python, SQL, Machine Learning, Deep Learning, and Power BI
+* 🐍 Skilled in Python, SQL, Machine Learning,  and Power BI
 * 🚀 Actively seeking opportunities in AI/ML, Data Analytics, and Python Development
 * 📍 Based in Bengaluru, Karnataka, India 🇮🇳
 
